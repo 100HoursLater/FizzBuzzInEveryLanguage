@@ -9,5 +9,5 @@ for(int i = 1; i <= 100; i++) {
         io->print(msg,"Buzz\n");
     } else {
         io->print(i,'\n');
-    }
-}
+    };
+};
